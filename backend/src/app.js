@@ -43,6 +43,8 @@ app.use('/uploads', express.static(uploadRoot));
 
 app.get('/health', (req, res) => res.json({ status: 'ok', time: new Date().toISOString() }));
 
+app.get('/', (req, res) => res.json({ name: 'Dwarkadhish Fuel Station ERP API', version: '1.0.0' }));
+
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/shifts', shiftRoutes);
